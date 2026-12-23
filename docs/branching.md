@@ -52,11 +52,11 @@ Together, they help improve software quality, professional responsibility, and p
   Even if your code works, ignoring customer security is unprofessional.
 
 6. Conclusion
-Software professionalism and accreditation play important roles in software engineering. Professionalism encourages engineers to work responsibly, honestly, and ethically, while accreditation helps ensure the quality of software engineering education. Both contribute to developing competent professionals and improving the quality of software products.
+The Software professionalism and accreditation play important roles in software engineering. Professionalism encourages engineers to work responsibly, honestly, and ethically, while accreditation helps ensure the quality of software engineering education. Both contribute to developing competent professionals and improving the quality of software products.
 6. Example Git Commands
 The following Git commands can be used to manage and track changes to this documentation page.
 Command 1:
-git status
+The git status
 This command displays the current state of the working directory and shows modified or untracked files.
 Command 2:
 git add docs/branching.md
