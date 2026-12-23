@@ -74,3 +74,7 @@ Example:
 
 Software certification and licensing are important aspects of software development and use. Certification helps ensure that software meets specific quality and security standards, while licensing defines how users can legally use, modify, and distribute software. Both help promote trustworthy, secure, and responsible software use.
 
+## Example: Software Certification and Licensing
+Software Certification: Microsoft Windows can be evaluated against security and quality standards to ensure it meets specific requirements.
+
+Software Licensing: Microsoft Windows uses a proprietary license, meaning users must follow Microsoft's rules and cannot freely modify or distribute its source code.
