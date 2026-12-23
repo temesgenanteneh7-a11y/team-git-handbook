@@ -42,3 +42,4 @@ Following disciplined software engineering practices helps minimize these risks 
 - `git status` — Check modified and untracked files in your working directory.
 - `git log --oneline -n 5` — Review the 5 most recent commits in the branch history.
 - `git diff HEAD~1` — Compare the latest commit against the previous commit.
+Contributor: Temesgen Getiso, ETS1624/18 - P-2
