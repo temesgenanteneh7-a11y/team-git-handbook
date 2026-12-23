@@ -10,3 +10,5 @@ Example commands:
 - `git status`
 - `git log --oneline`
 - `git switch -c feature/introduction`
+
+Maintainer: Temesgen Anteneh (ID: ETS1621/18)
