@@ -41,7 +41,18 @@ Continuous improvement processes.
 Software professionalism and accreditation are related because both support quality in the software engineering profession.
 Accreditation helps ensure that educational programs provide appropriate preparation for future software engineers. Software professionalism guides engineers to use their knowledge responsibly, ethically, and effectively in their workplace.
 Together, they help improve software quality, professional responsibility, and public trust.
-5. Conclusion
+5. Overall it means that a software engineer should not only know how to write code but should also know how to behave professionally when doing their job.
+  Example:
+  Imagine you are developing a banking application.
+*As a professional software engineer, you should:
+*Protect customers' financial information.
+*Make sure the application is secure.
+*Test the application before releasing it.
+*Report security weaknesses instead of hiding them.
+  Even if your code works, ignoring customer security is unprofessional.
+  
+
+6. Conclusion
 Software professionalism and accreditation play important roles in software engineering. Professionalism encourages engineers to work responsibly, honestly, and ethically, while accreditation helps ensure the quality of software engineering education. Both contribute to developing competent professionals and improving the quality of software products.
 [12/22/2026 8:50 PM] Sosi: 6. Example Git Commands
 The following Git commands can be used to manage and track changes to this documentation page.
