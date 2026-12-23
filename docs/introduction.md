@@ -9,3 +9,4 @@ Evolution of software engineering has shifted focus from ad-hoc scripts to colla
 Example commands:
 - `git status`
 - `git log --oneline`
+- `git switch -c feature/introduction`
