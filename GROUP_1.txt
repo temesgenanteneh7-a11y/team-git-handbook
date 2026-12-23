@@ -1,0 +1,12 @@
+Team Name: Group 1
+Course: Introduction to Software Engineering and Computing (ISEC)
+Instructor: Dr. Melak Mesfin
+Repository: https://github.com/temesgenanteneh7-a11y/team-git-handbook
+Release Tag: v1.0 (main @ 0f639d5)
+Group Size Note: Active group of 4 members (Temesgen Anteneh, Suweyba Nekir, Temesgen Getiso, and Temesgen Beyene).
+
+Members:
+1, Temesgen Anteneh, Maintainer, ETS1621/18, 
+2, Suweyba Nekir, Contributor, ETS1605/18, 
+3, Temesgen Getiso, Contributor, ETS1624/18, 
+4, Temesgen Beyene, Contributor, ETS1623/18, 
